@@ -42,7 +42,7 @@ CodeAlpha_BasicNetworkSniffer/
 ### 1. Clone the repository
 
 ```bash
-git remote add origin https://github.com/shrivardhankate/CodeAlpha_BasicNetworkSniffer.git
+git clone https://github.com/shrivardhankate/CodeAlpha_BasicNetworkSniffer.git
 cd CodeAlpha_BasicNetworkSniffer
 ```
 
