@@ -1,0 +1,21 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Private packet capture logs
+packet_log.txt
+packet_log.csv
+
+# Packet capture files
+*.pcap
+*.pcapng
+
+# Environment and editor files
+.env
+.vscode/
+.DS_Store
